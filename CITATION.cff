@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use research-narrative-studio, please cite this software and skill package."
+title: "research-narrative-studio: Empirical Open-Peer-Review Route Distillation & Auditable Scientific Framing Skill across Six Major Disciplines"
+type: software
+version: "2.1.0"
+date-released: "2026-12-07"
+license: MIT
+repository-code: "https://github.com/chengqing198-lang/research-narrative-studio"
+authors:
+  - family-names: Wang
+    given-names: Chenchen
+    orcid: "https://orcid.org/0009-0005-4884-3861"
+    affiliation: "Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
